@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Kanda ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #fff0f5;
+    color: #642c45;
+    text-align: center;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 25px 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.page.active {
+    display: flex;
+    animation: fade 0.8s ease;
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.heart {
+    font-size: 65px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.15); }
+}
+
+button {
+    background: #d6336c;
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 17px;
+    margin-top: 25px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #d6336c44;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.small {
+    font-size: 14px;
+    color: #a75c7a;
+}
+
+.photo {
+    width: 85%;
+    max-width: 300px;
+    border-radius: 20px;
+    margin: 15px;
+    box-shadow: 0 5px 20px #d6336c33;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+    <div class="heart">❤️</div>
+
+    <h1>Hello, My Kanda!</h1>
+
+    <p>
+        I made something special for you.
+        Something that comes straight from my heart.
+    </p>
+
+    <p class="small">
+        A little surprise for the person I love the most.
+    </p>
+
+    <button onclick="nextPage(2)">
+        Click here 💌
+    </button>
+</section>
+
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+    <div class="heart">💗</div>
+
+    <h1>Before You Read...</h1>
+
+    <p>
+        I don't know how to explain everything
+        I feel for you.
+        But today, I want to try.
+    </p>
+
+    <p>
+        So take a deep breath, my love.
+        This is just for you.
+    </p>
+
+    <button onclick="nextPage(3)">
+        Continue, Kanda ❤️
+    </button>
+</section>
+
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+    <div class="heart">🥹</div>
+
+    <h1>You Are My Favourite Person</h1>
+
+    <p>
+        Out of all the people in this world,
+        somehow my heart found you.
+    </p>
+
+    <p>
+        Your smile, your voice, your care
+        and even your silly little talks
+        mean so much to me.
+    </p>
+
+    <button onclick="nextPage(4)">
+        One more thing... 💕
+    </button>
+</section>
+
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+    <div class="heart">💌</div>
+
+    <h1>My Heart's Little Secret</h1>
+
+    <p>
+        Sometimes I wish you could see yourself
+        through my eyes.
+    </p>
+
+    <p>
+        Then you would understand why I smile
+        whenever I think about you.
+    </p>
+
+    <p>
+        You are not just someone I love.
+        You are someone I feel at home with.
+    </p>
+
+    <button onclick="nextPage(5)">
+        Read my heart ❤️
+    </button>
+</section>
+
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+    <div class="heart">❤️</div>
+
+    <h1>My Kanda, My Love</h1>
+
+    <p>
+        I love you more than these words
+        could ever explain.
+    </p>
+
+    <p>
+        Thank you for being a part of my life.
+        Thank you for making ordinary days
+        feel special.
+    </p>
+
+    <p>
+        No matter how busy life gets,
+        I hope we always find our way
+        back to each other.
+    </p>
+
+    <button onclick="nextPage(6)">
+        One last surprise... 💝
+    </button>
+</section>
+
+
+<!-- PAGE 6 -->
+<section class="page" id="page6">
+    <div class="heart">💖</div>
+
+    <h1>Forever, If You Ask Me</h1>
+
+    <p>
+        If I could choose one person
+        to share all my tomorrows with,
+        I would choose you.
+    </p>
+
+    <p>
+        Again and again.
+        In every lifetime.
+    </p>
+
+    <h1>I Love You, Vishal! ❤️</h1>
+
+    <p>
+        Yours always,
+        <br>
+        Your Thanu
+    </p>
+
+    <button onclick="nextPage(1)">
+        Read Again 💕
+    </button>
+</section>
+
+
+<script>
+function nextPage(pageNumber) {
+    document.querySelectorAll(".page").forEach(function(page) {
+        page.classList.remove("active");
+    });
+
+    document.getElementById("page" + pageNumber)
+        .classList.add("active");
+
+    window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>
